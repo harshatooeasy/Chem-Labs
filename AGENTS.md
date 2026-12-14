@@ -28,3 +28,11 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## ChemLab architecture
+- Keep the bounded educational chemical library and curated exact-match reaction engine in src/lib/chemistry.ts; unmodeled substances must never be ignored.
+- Keep chemistry rules independent of presentation, with conservation and unsupported-mixture tests in src/test/chemistry.test.ts.
+- Share transient lab selections and preferences via LabProvider at the root so navigation preserves a visit's workspace.
+- Store experiment history in Cloud; server-generated high-entropy HTTP-only visitor cookies scope every server read and delete by a hash, and never accept owner identity from client input.
+- Keep the schematic glassware visualization SVG-based and observation-driven; do not animate unsupported or condition-dependent outcomes as confirmed effects.
+- Use semantic laboratory colors in src/styles.css for all UI and SVG colors.

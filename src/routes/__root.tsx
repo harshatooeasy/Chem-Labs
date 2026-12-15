@@ -84,13 +84,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "ChemLab — Virtual Chemistry Laboratory" },
-      { name: "description", content: "Explore chemistry through scientifically grounded virtual experiments." },
+      {
+        name: "description",
+        content: "Explore chemistry through scientifically grounded virtual experiments.",
+      },
       { name: "author", content: "ChemLab" },
       { property: "og:title", content: "ChemLab — Virtual Chemistry Laboratory" },
-      { property: "og:description", content: "Explore chemistry through scientifically grounded virtual experiments." },
+      {
+        property: "og:description",
+        content: "Explore chemistry through scientifically grounded virtual experiments.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      
     ],
     links: [
       {
@@ -98,7 +103,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         href: appCss,
       },
       { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
-      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" },
+      {
+        rel: "stylesheet",
+        href: "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap",
+      },
     ],
   }),
   shellComponent: RootShell,
@@ -127,7 +135,11 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <LabProvider><Shell><Outlet /></Shell></LabProvider> breaks all child routes. */}
-      <LabProvider><Shell><Outlet /></Shell></LabProvider>
+      <LabProvider>
+        <Shell>
+          <Outlet />
+        </Shell>
+      </LabProvider>
     </QueryClientProvider>
   );
 }

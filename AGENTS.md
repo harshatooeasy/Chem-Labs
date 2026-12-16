@@ -36,3 +36,4 @@ use the editor.
 - Store experiment history in Cloud; server-generated high-entropy HTTP-only visitor cookies scope every server read and delete by a hash, and never accept owner identity from client input.
 - Keep the schematic glassware visualization SVG-based and observation-driven; do not animate unsupported or condition-dependent outcomes as confirmed effects.
 - Use semantic laboratory colors in src/styles.css for all UI and SVG colors.
+- Keep learning answer validation in src/lib/learning.ts and test correct and incorrect answers independently of the learning interface.

@@ -3,4 +3,4 @@
 - [x] Build interactive laboratory, observations and experiment reports.
 - [x] Add private Cloud experiment history.
 - [x] Add home, library, chemistry learning and settings screens.
-- [ ] Check laboratory interactions, downloads, mobile layout and tests.
+- [x] Check laboratory interactions, downloads, mobile layout and tests.
